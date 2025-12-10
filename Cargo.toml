@@ -3,18 +3,18 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 [package]
-name = "rust_project_template"
+name = "satisfying"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.97.1"
 description = """
-A base for me to use as the starting point of my projects written in Rust.
+Personal exploration and learning in SAT solving and SMT solving.
 """
 readme = "README.md"
-repository = "https://github.com/hashcatHitman/rust_project_template"
+repository = "https://github.com/hashcatHitman/satisfying"
 license = "Apache-2.0 OR MIT"
-keywords = ["project-template"]
-categories = ["rust-patterns", "development-tools"]
+keywords = ["sat", "smt", "solver", "satisfiability"]
+categories = ["mathematics", "security", "algorithms"]
 publish = false
 
 [profile.release]
