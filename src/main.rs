@@ -2,13 +2,11 @@
 //
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
-//! This isn't a real project.
+//! SAT solving! TODO: CLI?
 
-/// This isn't a real project.
-///
-/// ```rust
-/// println!("hello")
-/// ```
+use satisfying::solvetest;
+
+/// For now, this just does some pre-determined solving.
 fn main() {
-    println!("{}", satisfying::read_a_book());
+    solvetest();
 }
